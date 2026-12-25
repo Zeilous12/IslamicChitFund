@@ -17,10 +17,10 @@ export const seo = {};
 
 
 export const hero = {
-  eyebrow: '#1 everyday payments platform',
-  title: ['Money tools', 'for daily life'],
-  text: 'Track spending, pay bills and grow your savings from one calm app. Every account, card and goal sits together, so your money finally makes sense.',
-  cta: { label: 'Try It Free for 14 Days', href: '/pricing' },
+  eyebrow: '#1 everyday Islamic Fund platform',
+  title: ['Halal Money tools', 'for daily life'],
+  text: 'An Islamic Funds tool, made with 100% riba less, structure, with no processing fees.',
+  cta: { label: 'Try It with our available fund options', href: '/pricing' },
   floatCard: { title: 'Debit', text: 'Safe and simple payments made with a single tap' },
   avatar: face('tee', 42),
 } satisfies ComponentProps<typeof HeroPhone>; // @fill hero-phone
@@ -28,7 +28,7 @@ export const hero = {
 export const features = {
   id: 'features',
   layout: 'dot',
-  srTitle: 'What Zippy does for you',
+  srTitle: 'What IslamicFunds does for you',
   items: [
     {
       icon: 'sliders',
@@ -51,11 +51,11 @@ export const features = {
 export const account = {
   mockup: 'bank',
   tone: 'white',
-  brand: 'Zippy',
+  brand: 'IslamicFunds',
   title: ['Money with a', 'simpler toolkit'],
   items: [
     {
-      title: 'Track spending and grow savings',
+      title: 'Get Halal funds and an opportunity to get good returns',
       text: 'Keep an eye on every purchase and see what remains once your bills are covered.',
     },
     {
